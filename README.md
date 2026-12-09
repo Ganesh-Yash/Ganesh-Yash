@@ -326,15 +326,7 @@ Building AI solutions • Solving DSA problems • Showcasing real-world project
 
 <img src="https://raw.githubusercontent.com/Ganesh-Yash/Ganesh-Yash/main/github-metrics.svg" alt="GitHub Metrics" />
 
-</div>
 
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ganesh-Yash&bg_color=0D1117&color=8B5CF6&line=6366F1&point=A78BFA&area=true&hide_border=true"/>
-
-</div>
 
 ---
 
